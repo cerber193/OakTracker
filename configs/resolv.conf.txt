@@ -1,0 +1,4 @@
+forester@dc1:/$ cat /etc/resolv.conf
+nameserver 10.0.0.10
+nameserver 8.8.8.8
+search oakgrove.local

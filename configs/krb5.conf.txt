@@ -1,0 +1,18 @@
+forester@dc1:/$ cat /etc/krb5.conf
+# Include configuration file snippets before everything else, in
+# lexicographical order. The first definition of a parameter wins, and cannot
+# be overridden by another assignment later.
+[libdefaults]
+    default_realm = OAKGROVE.LOCAL
+    dns_lookup_realm = false
+    dns_lookup_kdc = true
+
+[realms]
+    OAKGROVE.LOCAL = {
+        kdc = 10.0.0.10
+        admin_server = 10.0.0.10
+    }
+
+[domain_realm]
+    .oakgrove.local = OAKGROVE.LOCAL
+    oakgrove.local = OAKGROVE.LOCAL

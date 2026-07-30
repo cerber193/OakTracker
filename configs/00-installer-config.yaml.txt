@@ -1,0 +1,10 @@
+forester@dc1:/$ cat /etc/netplan/00-installer-config.yaml
+cat: /etc/netplan/00-installer-config.yaml: Permission denied
+forester@dc1:/$ sudo cat /etc/netplan/00-installer-config.yaml
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: no
+      addresses:
+        - 10.0.0.10/24
