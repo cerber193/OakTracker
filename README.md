@@ -35,10 +35,15 @@
 | Этап | Задача | Статус |
 |------|--------|--------|
 | 1 | Инфраструктура (AD, DNS, Kerberos) | ✅ Готово |
-| 2 | Bash-скрипты, cron | 🟡 В процессе |
-| 3 | Nginx, PostgreSQL | ⬜ |
-| 4 | Сети (OSI, TCP/IP, Wireshark) | ⬜ |
-| Dev | Java Core, OakTracker | ⬜ |
+| 2 | Bash-скрипты, cron | ✅ Готово |
+| 3 | Docker (Nginx + PostgreSQL) | ✅ Готово |
+| 4 | Docker Compose | ✅ Готово |
+| 5 | PostgreSQL (CRUD) | ✅ Готово |
+| 6 | Java Core | 🟡 В процессе |
+| 7 | Kubernetes (Minikube) | 🟡 Теория |
+| 8 | CI/CD (GitLab) | ⬜ |
+| 9 | Сети (OSI, TCP/IP) | 🟡 В процессе |
+| Dev | Java Core, OakTracker | 🟡 В процессе |
 
 ## 📂 Структура проекта
 oakgrove-lab/
